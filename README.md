@@ -40,6 +40,22 @@ Here are a few of the technologies I've been working with recently:
 
 ---
 
+### 🌐 Live Deployments & Demos
+
+You can interact with some of my live projects here:
+
+- [MouseAI](https://mouseai.netlify.app/)
+- [ADmyBrand AI Suite](https://a-dmy-brand-ultimate-ui-ux-project-cw6n-q9j31q0e4.vercel.app/)
+- [StratSync UI](https://strat-sync-ui-project.vercel.app/)
+- [Discover Architects- Frontend only](https://discoverarchitects.onrender.com/)
+- [Personal Portfolio](https://shreya-portfolio-virid.vercel.app)
+- [Pokemon-Catch&Battle](https://pokemon-catch-battle-using-fast-api-lilac.vercel.app/)
+- [EcoSync- Energy Management](venerable-belekoy-5b5dd9.netlify.app/)
+
+
+---
+
+
 ### 🚀 Featured Projects
 
 | Project | Description | Key Technologies |
