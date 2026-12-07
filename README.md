@@ -95,6 +95,4 @@ You can interact with some of my live projects here:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyahhh&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
-
-![Profile Views](https://github.com/shreyahhh)
-
+![Profile views](https://komarev.com/ghpvc/?username=shreyahhh&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
